@@ -755,6 +755,120 @@ attributes:
     example: 00:11:22:33:44:55
     exclude_test: true
     exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cpsv/tunnel
+    tf_name: l2transport_l2protocol_cpsv_tunnel
+    optional: true
+    example: true
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cpsv/reverse-tunnel
+    tf_name: l2transport_l2protocol_cpsv_reverse_tunnel
+    optional: true
+    example: true
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cpsv/drop
+    tf_name: l2transport_l2protocol_cpsv_drop
+    optional: true
+    example: true
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cdp/drop
+    tf_name: l2transport_l2protocol_cdp_drop
+    optional: true
+    example: true
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cdp/forward
+    tf_name: l2transport_l2protocol_cdp_forward
+    optional: true
+    example: true
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cdp/tunnel
+    tf_name: l2transport_l2protocol_cdp_tunnel
+    optional: true
+    example: true
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cdp/experimental/mpls-experimental-bits
+    tf_name: l2transport_l2protocol_cdp_experimental
+    optional: true
+    example: 3
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/stp/drop
+    tf_name: l2transport_l2protocol_stp_drop
+    optional: true
+    example: true
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/stp/forward
+    tf_name: l2transport_l2protocol_stp_forward
+    optional: true
+    example: true
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/stp/tunnel
+    tf_name: l2transport_l2protocol_stp_tunnel
+    optional: true
+    example: true
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/stp/experimental/mpls-experimental-bits
+    tf_name: l2transport_l2protocol_stp_experimental
+    optional: true
+    example: 3
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/vtp/drop
+    tf_name: l2transport_l2protocol_vtp_drop
+    optional: true
+    example: true
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/vtp/forward
+    tf_name: l2transport_l2protocol_vtp_forward
+    optional: true
+    example: true
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/vtp/tunnel
+    tf_name: l2transport_l2protocol_vtp_tunnel
+    optional: true
+    example: true
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/vtp/experimental/mpls-experimental-bits
+    tf_name: l2transport_l2protocol_vtp_experimental
+    optional: true
+    example: 3
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/pvst/drop
+    tf_name: l2transport_l2protocol_pvst_drop
+    optional: true
+    example: true
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/pvst/forward
+    tf_name: l2transport_l2protocol_pvst_forward
+    optional: true
+    example: true
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/pvst/tunnel
+    tf_name: l2transport_l2protocol_pvst_tunnel
+    optional: true
+    example: true
+    exclude_test: true
+    exclude_example: true
+  - yang_name: Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/pvst/experimental/mpls-experimental-bits
+    tf_name: l2transport_l2protocol_pvst_experimental
+    optional: true
+    example: 3
+    exclude_test: true
+    exclude_example: true
   - yang_name: Cisco-IOS-XR-um-l2-ethernet-cfg:rewrite/ingress/tag/pop/one
     example: true
     exclude_test: true

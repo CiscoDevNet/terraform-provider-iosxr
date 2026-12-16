@@ -256,6 +256,25 @@ data "iosxr_interface_ethernet_subinterface" "example" {
 - `l2transport_encapsulation_untagged_dot1q_vlan_id_8` (Number) Single VLAN id or start of VLAN range
 - `l2transport_encapsulation_untagged_dot1q_vlan_id_9` (Number) Single VLAN id or start of VLAN range
 - `l2transport_encapsulation_untagged_ingress_source_mac` (String) Perform source MAC-based matching
+- `l2transport_l2protocol_cdp_drop` (Boolean) Drop this protocol's packets
+- `l2transport_l2protocol_cdp_experimental` (Number) Set the MPLS experimental bits for this interface
+- `l2transport_l2protocol_cdp_forward` (Boolean) Forward this protocol's packets
+- `l2transport_l2protocol_cdp_tunnel` (Boolean) Tunnel this protocol's packets
+- `l2transport_l2protocol_cpsv_drop` (Boolean) Drop these protocol packets
+- `l2transport_l2protocol_cpsv_reverse_tunnel` (Boolean) Tunnel at egress
+- `l2transport_l2protocol_cpsv_tunnel` (Boolean) Tunnel at ingress
+- `l2transport_l2protocol_pvst_drop` (Boolean) Drop this protocol's packets
+- `l2transport_l2protocol_pvst_experimental` (Number) Set the MPLS experimental bits for this interface
+- `l2transport_l2protocol_pvst_forward` (Boolean) Forward this protocol's packets
+- `l2transport_l2protocol_pvst_tunnel` (Boolean) Tunnel this protocol's packets
+- `l2transport_l2protocol_stp_drop` (Boolean) Drop this protocol's packets
+- `l2transport_l2protocol_stp_experimental` (Number) Set the MPLS experimental bits for this interface
+- `l2transport_l2protocol_stp_forward` (Boolean) Forward this protocol's packets
+- `l2transport_l2protocol_stp_tunnel` (Boolean) Tunnel this protocol's packets
+- `l2transport_l2protocol_vtp_drop` (Boolean) Drop this protocol's packets
+- `l2transport_l2protocol_vtp_experimental` (Number) Set the MPLS experimental bits for this interface
+- `l2transport_l2protocol_vtp_forward` (Boolean) Forward this protocol's packets
+- `l2transport_l2protocol_vtp_tunnel` (Boolean) Tunnel this protocol's packets
 - `lldp` (Boolean) LLDP interface configuration commands
 - `lldp_receive_disable` (Boolean) Disable LLDP RX on an interface
 - `lldp_tagged` (Boolean) Enable VLAN tagging on LLDP PDU on an interface

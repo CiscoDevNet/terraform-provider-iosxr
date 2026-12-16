@@ -662,6 +662,82 @@ func (d *InterfaceEthernetSubinterfaceDataSource) Schema(ctx context.Context, re
 				MarkdownDescription: "Perform destination MAC-based matching",
 				Computed:            true,
 			},
+			"l2transport_l2protocol_cpsv_tunnel": schema.BoolAttribute{
+				MarkdownDescription: "Tunnel at ingress",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_cpsv_reverse_tunnel": schema.BoolAttribute{
+				MarkdownDescription: "Tunnel at egress",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_cpsv_drop": schema.BoolAttribute{
+				MarkdownDescription: "Drop these protocol packets",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_cdp_drop": schema.BoolAttribute{
+				MarkdownDescription: "Drop this protocol's packets",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_cdp_forward": schema.BoolAttribute{
+				MarkdownDescription: "Forward this protocol's packets",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_cdp_tunnel": schema.BoolAttribute{
+				MarkdownDescription: "Tunnel this protocol's packets",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_cdp_experimental": schema.Int64Attribute{
+				MarkdownDescription: "Set the MPLS experimental bits for this interface",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_stp_drop": schema.BoolAttribute{
+				MarkdownDescription: "Drop this protocol's packets",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_stp_forward": schema.BoolAttribute{
+				MarkdownDescription: "Forward this protocol's packets",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_stp_tunnel": schema.BoolAttribute{
+				MarkdownDescription: "Tunnel this protocol's packets",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_stp_experimental": schema.Int64Attribute{
+				MarkdownDescription: "Set the MPLS experimental bits for this interface",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_vtp_drop": schema.BoolAttribute{
+				MarkdownDescription: "Drop this protocol's packets",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_vtp_forward": schema.BoolAttribute{
+				MarkdownDescription: "Forward this protocol's packets",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_vtp_tunnel": schema.BoolAttribute{
+				MarkdownDescription: "Tunnel this protocol's packets",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_vtp_experimental": schema.Int64Attribute{
+				MarkdownDescription: "Set the MPLS experimental bits for this interface",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_pvst_drop": schema.BoolAttribute{
+				MarkdownDescription: "Drop this protocol's packets",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_pvst_forward": schema.BoolAttribute{
+				MarkdownDescription: "Forward this protocol's packets",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_pvst_tunnel": schema.BoolAttribute{
+				MarkdownDescription: "Tunnel this protocol's packets",
+				Computed:            true,
+			},
+			"l2transport_l2protocol_pvst_experimental": schema.Int64Attribute{
+				MarkdownDescription: "Set the MPLS experimental bits for this interface",
+				Computed:            true,
+			},
 			"rewrite_ingress_tag_pop_one": schema.BoolAttribute{
 				MarkdownDescription: "Remove outer tag only",
 				Computed:            true,

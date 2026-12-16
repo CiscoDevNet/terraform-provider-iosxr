@@ -985,6 +985,94 @@ func (r *InterfaceEthernetSubinterfaceResource) Schema(ctx context.Context, req 
 					stringvalidator.RegexMatches(regexp.MustCompile(`[0-9a-fA-F]{2}(:[0-9a-fA-F]{2}){5}`), ""),
 				},
 			},
+			"l2transport_l2protocol_cpsv_tunnel": schema.BoolAttribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Tunnel at ingress").String,
+				Optional:            true,
+			},
+			"l2transport_l2protocol_cpsv_reverse_tunnel": schema.BoolAttribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Tunnel at egress").String,
+				Optional:            true,
+			},
+			"l2transport_l2protocol_cpsv_drop": schema.BoolAttribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Drop these protocol packets").String,
+				Optional:            true,
+			},
+			"l2transport_l2protocol_cdp_drop": schema.BoolAttribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Drop this protocol's packets").String,
+				Optional:            true,
+			},
+			"l2transport_l2protocol_cdp_forward": schema.BoolAttribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Forward this protocol's packets").String,
+				Optional:            true,
+			},
+			"l2transport_l2protocol_cdp_tunnel": schema.BoolAttribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Tunnel this protocol's packets").String,
+				Optional:            true,
+			},
+			"l2transport_l2protocol_cdp_experimental": schema.Int64Attribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Set the MPLS experimental bits for this interface").AddIntegerRangeDescription(0, 7).String,
+				Optional:            true,
+				Validators: []validator.Int64{
+					int64validator.Between(0, 7),
+				},
+			},
+			"l2transport_l2protocol_stp_drop": schema.BoolAttribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Drop this protocol's packets").String,
+				Optional:            true,
+			},
+			"l2transport_l2protocol_stp_forward": schema.BoolAttribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Forward this protocol's packets").String,
+				Optional:            true,
+			},
+			"l2transport_l2protocol_stp_tunnel": schema.BoolAttribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Tunnel this protocol's packets").String,
+				Optional:            true,
+			},
+			"l2transport_l2protocol_stp_experimental": schema.Int64Attribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Set the MPLS experimental bits for this interface").AddIntegerRangeDescription(0, 7).String,
+				Optional:            true,
+				Validators: []validator.Int64{
+					int64validator.Between(0, 7),
+				},
+			},
+			"l2transport_l2protocol_vtp_drop": schema.BoolAttribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Drop this protocol's packets").String,
+				Optional:            true,
+			},
+			"l2transport_l2protocol_vtp_forward": schema.BoolAttribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Forward this protocol's packets").String,
+				Optional:            true,
+			},
+			"l2transport_l2protocol_vtp_tunnel": schema.BoolAttribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Tunnel this protocol's packets").String,
+				Optional:            true,
+			},
+			"l2transport_l2protocol_vtp_experimental": schema.Int64Attribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Set the MPLS experimental bits for this interface").AddIntegerRangeDescription(0, 7).String,
+				Optional:            true,
+				Validators: []validator.Int64{
+					int64validator.Between(0, 7),
+				},
+			},
+			"l2transport_l2protocol_pvst_drop": schema.BoolAttribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Drop this protocol's packets").String,
+				Optional:            true,
+			},
+			"l2transport_l2protocol_pvst_forward": schema.BoolAttribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Forward this protocol's packets").String,
+				Optional:            true,
+			},
+			"l2transport_l2protocol_pvst_tunnel": schema.BoolAttribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Tunnel this protocol's packets").String,
+				Optional:            true,
+			},
+			"l2transport_l2protocol_pvst_experimental": schema.Int64Attribute{
+				MarkdownDescription: helpers.NewAttributeDescription("Set the MPLS experimental bits for this interface").AddIntegerRangeDescription(0, 7).String,
+				Optional:            true,
+				Validators: []validator.Int64{
+					int64validator.Between(0, 7),
+				},
+			},
 			"rewrite_ingress_tag_pop_one": schema.BoolAttribute{
 				MarkdownDescription: helpers.NewAttributeDescription("Remove outer tag only").String,
 				Optional:            true,
